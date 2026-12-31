@@ -43,7 +43,7 @@ After the course, I compared it with simpler options, using 5-fold cross-validat
 
 ## How this was made
 
-`[CONFIRM: how AI was used during the course, if at all]`
+I did the course project, including the original code and notes, without AI.
 
 After the course, I prepared this version with Claude, an AI assistant. It rewrote the code to use standard scikit-learn in place of the course's helper code, fixed typos in my notes, wrote this README, and added the "Looking back" comparison. The rewritten code gives the same scores as my original.
 
